@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website\" && npm create vite@latest . -- --template react-ts --yes 2>&1)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website\" && echo y | npm create vite@latest . -- --template react-ts 2>&1)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website\" && npm create vite@latest tutoring-platform -- --template react-ts 2>&1)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && npm install 2>&1)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && npm install @supabase/supabase-js @100mslive/roomkit-react @100mslive/react-sdk react-router-dom recharts date-fns @tanstack/react-query zustand react-hook-form @hookform/resolvers zod lucide-react class-variance-authority clsx tailwind-merge tailwindcss-animate 2>&1)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && npm install @supabase/supabase-js @100mslive/roomkit-react @100mslive/react-sdk react-router-dom recharts date-fns @tanstack/react-query zustand react-hook-form @hookform/resolvers zod lucide-react class-variance-authority clsx tailwind-merge tailwindcss-animate --legacy-peer-deps 2>&1)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && npm install -D tailwindcss postcss autoprefixer 2>&1)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && npm install -D tailwindcss postcss autoprefixer --legacy-peer-deps 2>&1)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && npx tailwindcss init -p 2>&1 && npm install @radix-ui/react-avatar @radix-ui/react-dialog @radix-ui/react-dropdown-menu @radix-ui/react-label @radix-ui/react-select @radix-ui/react-separator @radix-ui/react-slot @radix-ui/react-tabs @radix-ui/react-toast @radix-ui/react-badge @radix-ui/react-popover @radix-ui/react-calendar react-day-picker --legacy-peer-deps 2>&1)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && ./node_modules/.bin/tailwindcss init -p 2>&1)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && npm install -D tailwindcss@3 postcss autoprefixer --legacy-peer-deps 2>&1)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && ls node_modules/.bin/ | grep tailwind && node_modules/.bin/tailwindcss init -p 2>&1)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && npm install @radix-ui/react-avatar @radix-ui/react-dialog @radix-ui/react-dropdown-menu @radix-ui/react-label @radix-ui/react-select @radix-ui/react-separator @radix-ui/react-slot @radix-ui/react-tabs @radix-ui/react-toast @radix-ui/react-popover react-day-picker --legacy-peer-deps 2>&1)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && npx tsc --noEmit --strict 2>&1 | head -60)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && npx tsc --noEmit 2>&1 | head -80)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && cp .env.example .env && npm run build 2>&1 | head -80)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && npm run build 2>&1 | head -100)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && npm run build 2>&1 | tail -20)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && npm run build 2>&1 | tail -30)",
+      "Bash(cd \"/c/Users/Baile/Downloads/Tutoring Website/tutoring-platform\" && npm run build 2>&1)"
+    ]
+  }
+}

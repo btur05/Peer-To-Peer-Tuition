@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"C:\\\\Users\\\\Baile\\\\Downloads\\\\Tutoring Website\\\\tutoring-platform\" && npm uninstall @100mslive/react-sdk @100mslive/roomkit-react 2>&1)",
+      "Bash(cd \"C:\\\\Users\\\\Baile\\\\Downloads\\\\Tutoring Website\\\\tutoring-platform\" && npx tsc --noEmit 2>&1 | head -60)",
+      "Bash(cd \"C:\\\\Users\\\\Baile\\\\Downloads\\\\Tutoring Website\\\\tutoring-platform\" && npx vite build 2>&1 | tail -20)",
+      "Bash(cd \"C:\\\\Users\\\\Baile\\\\Downloads\\\\Tutoring Website\\\\tutoring-platform\" && npm run build 2>&1 | tail -20)",
+      "Bash(cd \"C:\\\\Users\\\\Baile\\\\Downloads\\\\Tutoring Website\\\\tutoring-platform\" && npx tsc --noEmit 2>&1)",
+      "Bash(cd \"C:\\\\Users\\\\Baile\\\\Downloads\\\\Tutoring Website\\\\tutoring-platform\" && npm run build 2>&1 | grep \"error TS\" | head -20)",
+      "WebFetch(domain:github.com)",
+      "Bash(cd:*)"
+    ]
+  }
+}
